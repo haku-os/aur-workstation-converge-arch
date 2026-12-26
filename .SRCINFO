@@ -1,0 +1,26 @@
+pkgbase = workstation-converge
+	pkgdesc = Modular, parameterized, layered workstation convergence engine (layers 01-07)
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/haku-os/aur-workstation-converge
+	arch = any
+	license = MIT
+	depends = bash
+	depends = git
+	depends = acl
+	depends = jq
+	depends = rsync
+	depends = systemd
+	optdepends = chezmoi: orquestación de dotfiles desde repositorios propios
+	optdepends = forkhub: gestión y sincronización de flota de forks (dúo aur-forkhub)
+	optdepends = google-dev: configuración de Java 21, adbusers y Android SDK (dúo aur-google-dev)
+	optdepends = shared_dir: estructura compartida /z* y watchers ACL (dúo aur-shared_dir)
+	optdepends = synchub: sincronización declarativa rclone/Btrfs (dúo aur-synchub)
+	optdepends = yay: instalación de paquetes AUR
+	optdepends = curl: descarga de fondos globales configurables
+	optdepends = pciutils: detección de GPU Intel para fix i915
+	options = !debug
+	source = workstation-converge-REPLACE_WITH_UPSTREAM_COMMIT.tar.gz::https://github.com/haku-os/aur-workstation-converge/archive/REPLACE_WITH_UPSTREAM_COMMIT.tar.gz
+	sha256sums = SKIP
+
+pkgname = workstation-converge
