@@ -20,7 +20,7 @@ pkgbase = workstation-converge
 	optdepends = curl: descarga de fondos globales configurables
 	optdepends = pciutils: detección de GPU Intel para fix i915
 	options = !debug
-	source = workstation-converge-REPLACE_WITH_UPSTREAM_COMMIT.tar.gz::https://github.com/haku-os/aur-workstation-converge/archive/REPLACE_WITH_UPSTREAM_COMMIT.tar.gz
-	sha256sums = SKIP
+	source = workstation-converge-f8471f54117fd7c6eefbeec0e28fef6b31731668.tar.gz::https://github.com/haku-os/aur-workstation-converge/archive/f8471f54117fd7c6eefbeec0e28fef6b31731668.tar.gz
+	sha256sums = bbf3fa9bbd5b7eb61fb09fb705cc39afb3821d3974a2c7ae001f08721a2b7784
 
 pkgname = workstation-converge
