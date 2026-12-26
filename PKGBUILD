@@ -1,13 +1,13 @@
 pkgname=workstation-converge
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
-_commit='6aa99e8a46bc21830a6e10aeb6f0738e8965b159'
+_commit='27a5242dd14cd02e67f2bec7474f2f82233aac53'
 pkgdesc='Modular, parameterized, layered workstation convergence engine (layers 01-07)'
 arch=('any')
 url='https://github.com/haku-os/aur-workstation-converge'
 license=('MIT')
 options=('!debug')
-depends=('bash' 'git' 'acl' 'jq' 'rsync' 'systemd')
+depends=('bash' 'git' 'acl' 'jq' 'rsync' 'systemd' 'openssl' 'sudo')
 optdepends=(
   'chezmoi: orquestación de dotfiles desde repositorios propios'
   'forkhub: gestión y sincronización de flota de forks (dúo aur-forkhub)'
@@ -21,7 +21,7 @@ optdepends=(
 source=(
   "${pkgname}-${_commit}.tar.gz::${url}/archive/${_commit}.tar.gz"
 )
-sha256sums=('d2fb9bce5ed38e9b2a047af094725b17f0771b1624ee48cb56afaf7edf632d1f')
+sha256sums=('41968d6e00e86a2c33ae8a21b185f6ff8f0f324cc86e2dd53132124957522a33')
 
 package() {
   local source_dir="${srcdir}/aur-${pkgname}-${_commit}"
