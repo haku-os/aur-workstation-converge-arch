@@ -1,6 +1,6 @@
 pkgbase = workstation-converge
 	pkgdesc = Modular, parameterized, layered workstation convergence engine (layers 01-07)
-	pkgver = 0.1.1
+	pkgver = 0.2.0
 	pkgrel = 1
 	url = https://github.com/haku-os/aur-workstation-converge
 	arch = any
@@ -22,7 +22,7 @@ pkgbase = workstation-converge
 	optdepends = curl: descarga de fondos globales configurables
 	optdepends = pciutils: detección de GPU Intel para fix i915
 	options = !debug
-	source = workstation-converge-27a5242dd14cd02e67f2bec7474f2f82233aac53.tar.gz::https://github.com/haku-os/aur-workstation-converge/archive/27a5242dd14cd02e67f2bec7474f2f82233aac53.tar.gz
-	sha256sums = 41968d6e00e86a2c33ae8a21b185f6ff8f0f324cc86e2dd53132124957522a33
+	source = workstation-converge-ae2836a06a282e44102162be8971cd747db56924.tar.gz::https://github.com/haku-os/aur-workstation-converge/archive/ae2836a06a282e44102162be8971cd747db56924.tar.gz
+	sha256sums = 025e158ac33781b81fb52848736e94441f25e952d05b68b37460fc4c1fac5099
 
 pkgname = workstation-converge

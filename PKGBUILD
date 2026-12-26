@@ -1,7 +1,7 @@
 pkgname=workstation-converge
-pkgver=0.1.1
+pkgver=0.2.0
 pkgrel=1
-_commit='27a5242dd14cd02e67f2bec7474f2f82233aac53'
+_commit='ae2836a06a282e44102162be8971cd747db56924'
 pkgdesc='Modular, parameterized, layered workstation convergence engine (layers 01-07)'
 arch=('any')
 url='https://github.com/haku-os/aur-workstation-converge'
@@ -21,7 +21,7 @@ optdepends=(
 source=(
   "${pkgname}-${_commit}.tar.gz::${url}/archive/${_commit}.tar.gz"
 )
-sha256sums=('41968d6e00e86a2c33ae8a21b185f6ff8f0f324cc86e2dd53132124957522a33')
+sha256sums=('025e158ac33781b81fb52848736e94441f25e952d05b68b37460fc4c1fac5099')
 
 package() {
   local source_dir="${srcdir}/aur-${pkgname}-${_commit}"
