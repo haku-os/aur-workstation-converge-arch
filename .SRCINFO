@@ -1,7 +1,7 @@
 pkgbase = workstation-converge
 	pkgdesc = Modular, parameterized, layered workstation convergence engine (layers 01-07)
 	pkgver = 0.2.0
-	pkgrel = 5
+	pkgrel = 6
 	url = https://github.com/robert-flo/aur-workstation-converge
 	arch = any
 	license = MIT
@@ -23,7 +23,7 @@ pkgbase = workstation-converge
 	optdepends = pciutils: detección de GPU Intel para fix i915
 	options = !debug
 	backup = etc/workstation-converge/sudoers.json
-	source = workstation-converge-02b521f8f2fbd943cb279c240a6f97465174b6a5.tar.gz::https://github.com/robert-flo/aur-workstation-converge/archive/02b521f8f2fbd943cb279c240a6f97465174b6a5.tar.gz
-	sha256sums = 818ca379e0ee97b8e9eae18d16fe42029d272176aa64f6721af92ce1446a5129
+	source = workstation-converge-6bf41d39d120b76513f2821bd1cab84c1618eb1f.tar.gz::https://github.com/robert-flo/aur-workstation-converge/archive/6bf41d39d120b76513f2821bd1cab84c1618eb1f.tar.gz
+	sha256sums = 3012a820dc0968fc475f7ebf5bad3afb84aca37b24ba974b3f1a6614fab6f87f
 
 pkgname = workstation-converge
