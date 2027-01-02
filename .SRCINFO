@@ -1,7 +1,7 @@
 pkgbase = workstation-converge
 	pkgdesc = Modular, parameterized, layered workstation convergence engine (layers 01-07)
 	pkgver = 0.2.0
-	pkgrel = 20
+	pkgrel = 21
 	url = https://github.com/robert-flo/aur-workstation-converge
 	arch = any
 	license = MIT
@@ -9,6 +9,8 @@ pkgbase = workstation-converge
 	depends = git
 	depends = acl
 	depends = jq
+	depends = python
+	depends = python-yaml
 	depends = rsync
 	depends = systemd
 	depends = openssl
@@ -24,7 +26,7 @@ pkgbase = workstation-converge
 	optdepends = btrfs-progs: rollback de sesiones amnésicas sandbox
 	options = !debug
 	backup = etc/workstation-converge/sudoers.json
-	source = workstation-converge-46490b6a1cae2db7016ba45a7577c00479c87182.tar.gz::https://github.com/robert-flo/aur-workstation-converge/archive/46490b6a1cae2db7016ba45a7577c00479c87182.tar.gz
-	sha256sums = 02a6dadc68592406f52f14f77272201bd2b27fae33dc3191e64c2d03c0e45c95
+	source = workstation-converge-e440ea9299359491108ef32d801a416d0141a392.tar.gz::https://github.com/robert-flo/aur-workstation-converge/archive/e440ea9299359491108ef32d801a416d0141a392.tar.gz
+	sha256sums = 62e124eb5bf44125baab338b9073f87bc4cbb8db0e25b493341e2625212564c4
 
 pkgname = workstation-converge
